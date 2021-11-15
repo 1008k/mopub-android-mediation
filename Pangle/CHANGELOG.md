@@ -1,4 +1,8 @@
 ## Changelog
+  * 4.1.1.1.0
+     * This version of the adapters has been certified with Pangle 4.1.1.1 and MoPub SDK 5.18.0.
+     * Remove provider from manifest.
+
   * 4.0.1.3.0
      * This version of the adapters has been certified with Pangle 4.0.1.3 and MoPub SDK 5.18.0.
 
